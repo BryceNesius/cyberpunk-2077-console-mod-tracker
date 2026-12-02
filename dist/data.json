@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-02T00:00:00Z",
+  "mode": "catalog-preview",
+  "sourceNote": "Verified selection from indexed mod.io pages, checked December 2, 2026; not a complete or live feed. Dates are the pages’ catalog Date live values, not console approval dates. Scheduled tracking requires a mod.io API key.",
+  "mods": [
+    {"id":6474033,"title":"Overclock Overheat","author":"Seijax","summary":"Pause and resume Overclock without wasting its charge. Exhausting the charge triggers overheating and temporarily prevents another activation.","url":"https://mod.io/g/cyberpunk-2077/m/overclock-overheat","publishedAt":"2026-11-18","platforms":["PS5","Xbox Series","Switch 2"],"category":"Quickhacking"},
+    {"id":6444973,"title":"Computer Anywhere [DQC]","author":"Deceptious","summary":"Access the Net on the go through a portable computer. Requires Deceptious Quest Core and initial activation at V’s H10 apartment.","url":"https://mod.io/g/cyberpunk-2077/m/computer-anywhere-dqc","publishedAt":"2026-10-19","platforms":["PS5","Xbox Series","Switch 2"],"category":"Immersion"},
+    {"id":6425023,"title":"Scannable Stash [DQC]","author":"Deceptious","summary":"Scan V’s weapon displays to identify collected weapons and discover what belongs in each empty slot. Requires Deceptious Quest Core.","url":"https://mod.io/g/cyberpunk-2077/m/scannable-stash-dqc","publishedAt":"2026-10-19","platforms":["PS5","Xbox Series","Switch 2"],"category":"Quality of life"},
+    {"id":6377769,"title":"Quickhack Loadouts","author":"RMK_","summary":"Save, label and switch between cyberdeck quickhack loadouts from the equip menu, with quickhacks restored in their saved order.","url":"https://mod.io/g/cyberpunk-2077/m/quickhack-loadouts","publishedAt":"2026-09-15","platforms":["PS5","Xbox Series","Switch 2"],"category":"Quickhacking"},
+    {"id":6383281,"title":"Metro Cams","author":"Deceptious","summary":"Watch your NCART journey through four usable CCTV viewpoints, including front and rear exterior cameras and two interior views.","url":"https://mod.io/g/cyberpunk-2077/m/metro-cams","publishedAt":"2026-09-15","platforms":["PS5","Xbox Series","Switch 2"],"category":"Immersion"},
+    {"id":6383192,"title":"Night City Interactions","author":"Deceptious","summary":"Visit drinking spots around Night City alone or with a partner. Includes the Edgerunners Tour quest and its familiar locations.","url":"https://mod.io/g/cyberpunk-2077/m/night-city-interactions2","publishedAt":"2026-09-15","platforms":["PS5","Xbox Series","Switch 2"],"category":"Immersion"}
+  ],
+  "days": [
+    {"date":"2026-11-18","new":[6474033],"updated":[]},
+    {"date":"2026-10-19","new":[6444973,6425023],"updated":[]},
+    {"date":"2026-09-15","new":[6377769,6383281,6383192],"updated":[]}
+  ]
+}
