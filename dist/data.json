@@ -1,8 +1,25 @@
 {
-  "checkedAt": "2026-12-08T03:32:23.300Z",
+  "checkedAt": "2026-12-08T15:30:08.256Z",
   "mode": "tracked",
   "sourceNote": "Console catalog checked through the mod.io API. New and updated dates are first observed UTC dates, not guaranteed release dates. The first successful check is a baseline.",
   "mods": [
+    {
+      "id": 6222921,
+      "title": "Judy Romanced Enhanced",
+      "author": "Deceptious",
+      "summary": "Adds a few different states for Judy to be in when you visit her apartment once romanced; no longer stuck to her window.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/judy-romanced-enhanced1",
+      "publishedAt": "2026-08-26",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/0c91/6222921/crop_640x360/jre.png",
+      "category": "Japan disapproves",
+      "fingerprint": "5785b0bb65dea8a9e9babc692131925e458028e67dc7ec2c2d3849b10d9dfbfe",
+      "available": true
+    },
     {
       "id": 6272372,
       "title": "Readable Shards",
@@ -68,7 +85,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/7b94/6311823/crop_640x360/header.1.jpg",
       "category": "User Interface (UI)",
-      "fingerprint": "6d0d1ba09eb2bb01e8075592a45fcaacdd307c08cfc24683196ea3832eb953de",
+      "fingerprint": "1ab3759bbc5c9c963a665b1885bda01aa16a89527d5b26d01317a719df77604c",
       "available": true
     },
     {
@@ -412,6 +429,74 @@
       "available": true
     },
     {
+      "id": 6374405,
+      "title": "Immersive Food Vendors - Dogtown",
+      "author": "Deceptious",
+      "summary": "Adds a little immersion to the Dogtown food vendors you can buy food from, you can now actually have animated snack when visiting them!",
+      "url": "https://mod.io/g/cyberpunk-2077/m/immersive-food-vendors-dogtown",
+      "publishedAt": "2026-09-15",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/5743/6374405/crop_640x360/ifvd.png",
+      "category": "Other Gameplay",
+      "fingerprint": "f134b7727b2d9ec9971f3f911736f8d919aa92eb8b9fb061e4365682d513b51b",
+      "available": true
+    },
+    {
+      "id": 6374828,
+      "title": "Panam Romanced Enhanced",
+      "author": "Deceptious",
+      "summary": "Panam now Eats, Drinks, Sleeps and uses her phone around the Aldecaldos' camp, and showers, if you have romanced her. V can chat with and hug her at any of her activity spots, and her bed also now works more reliably.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/panam-romanced-enhanced",
+      "publishedAt": "2026-09-15",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/dc24/6374828/crop_640x360/pre.png",
+      "category": "Japan disapproves",
+      "fingerprint": "8d0af0196d9b6b283657d1ffe727bbbb9bc5b7e915cbed661ce7efcd22655bfe",
+      "available": true
+    },
+    {
+      "id": 6374850,
+      "title": "River Romanced Enhanced",
+      "author": "Deceptious",
+      "summary": "River now Eats, Drinks, Sleeps and Worksout around Joss' family trailer; if you have romanced him he also Showers, and V can hug and kiss him at any of his activity spots.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/river-romanced-enhanced",
+      "publishedAt": "2026-09-15",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/2d22/6374850/crop_640x360/rre.png",
+      "category": "Japan disapproves",
+      "fingerprint": "f43e2ff94ab89b655bed15dff62b2f5cf05d636c26ebd1dff6373dd13b810d50",
+      "available": true
+    },
+    {
+      "id": 6374863,
+      "title": "Kerry Romanced Enhanced",
+      "author": "Deceptious",
+      "summary": "Adds a few different states for Kerry to be in when you visit him. Adds options to listen to him play guitar. Adds the option to hug and kiss him, if you are in a relationship.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/kerry-romanced-enhanced",
+      "publishedAt": "2026-09-15",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/3558/6374863/crop_640x360/kre.png",
+      "category": "Japan disapproves",
+      "fingerprint": "4ffc608a7e8b58e1cec5e8ce519af0b0b554e2fc27eea52d32ccaeba8c410145",
+      "available": true
+    },
+    {
       "id": 6377769,
       "title": "Quickhack Loadouts",
       "author": "RMK_",
@@ -510,7 +595,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/b9a0/6386187/crop_640x360/damage_scaling_enemy_2x.1.jpg",
       "category": "Combat",
-      "fingerprint": "56f007bec1748c08b1b78691eb98a7155395bfb8d2f945bb23d8d91a449c751c",
+      "fingerprint": "4ec87015c4e6fea71ef0e51e9f7ebd2aab58d4eda6223876f6bf84f57b313529",
       "available": true
     },
     {
@@ -527,7 +612,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/f57e/6387623/crop_640x360/damage_scaling_enemy_15x.1.jpg",
       "category": "Combat",
-      "fingerprint": "312700216548650b35ab8d4123c5a0b89cb97e10969f178f2b3262ccd2079174",
+      "fingerprint": "46864b6b64220b2da081ad363c2aca5e3448518ff82c347e491ab4d5f4f7deed",
       "available": true
     },
     {
@@ -544,7 +629,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/d8e9/6387640/crop_640x360/damage_scaling_enemy_125x.1.jpg",
       "category": "Combat",
-      "fingerprint": "ba8995929cb06412ccd748ca58a462ceb4fca48b5fb9adb7f5b05d000ea6b12b",
+      "fingerprint": "3388a31497524e2e9f5a8f18b559860bde3e0cb7b00f1b255c7c55376ed1596a",
       "available": true
     },
     {
@@ -561,7 +646,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/e571/6387644/crop_640x360/damage_scaling_enemy_075x.1.jpg",
       "category": "Combat",
-      "fingerprint": "3f1eaa9762849cd4b5ca6fec259461d95466a80b9041f4dbe980b35c8e834d6e",
+      "fingerprint": "a75b43834b7c00e80afe2e2528a192ffbc03445dde72c26456cdbb2be6d4c90e",
       "available": true
     },
     {
@@ -595,7 +680,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/51d3/6387649/crop_640x360/damage_scaling_enemy_10x.1.jpg",
       "category": "Combat",
-      "fingerprint": "ef82f84c050c87d5014855b58adb058fb3a8c896082886746d0d9329b9e6c8cf",
+      "fingerprint": "c2dcf1413d8129d5d68c42acc280f6f166d6ba84713c245414118737c3e86ca3",
       "available": true
     },
     {
@@ -612,7 +697,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/4190/6387806/crop_640x360/damage_scaling_player_05x.1.jpg",
       "category": "Combat",
-      "fingerprint": "1d8773898312bac88dcecd832db2901dd48a9574ab634ca143a04b8c1292a8e7",
+      "fingerprint": "acd5e8080605483ed86b5da2acfe316c416155b045461d5e88c71e5531a7daca",
       "available": true
     },
     {
@@ -629,7 +714,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/38e8/6387815/crop_640x360/damage_scaling_player_075x.1.jpg",
       "category": "Combat",
-      "fingerprint": "db541ea3ab5fbe4d921f6729e8cd0e7f212eb8f88a82a13766f98933fe722866",
+      "fingerprint": "a639d6aa177545dbd2d29a665e582bc7c42b4d1b5391035e410d530709ea9ab1",
       "available": true
     },
     {
@@ -646,7 +731,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/28c3/6387817/crop_640x360/damage_scaling_player_125x.1.jpg",
       "category": "Combat",
-      "fingerprint": "b0979dd9e23ab5ff84f376a678ee20f88e9ba14af66b185effc70a12e70cd6c9",
+      "fingerprint": "a0f79f530a6cdfd97ac2cf319dd8ddd3d65d8ce9b678672209418ba6f7423e35",
       "available": true
     },
     {
@@ -663,7 +748,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/c53e/6387818/crop_640x360/damage_scaling_player_15x.1.jpg",
       "category": "Combat",
-      "fingerprint": "4a221f519463bb2dc7e1684f4898afbd6534b3c215acf4d8cc9995cad1543b3d",
+      "fingerprint": "d064fa299a82d5cde29109914f61eb9df6f15526cf301d000a731f1de0373df8",
       "available": true
     },
     {
@@ -680,7 +765,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/010b/6387819/crop_640x360/damage_scaling_player_2x.1.jpg",
       "category": "Combat",
-      "fingerprint": "3f03f8ebc05f420275548fb5efbf74ede2c6def55de5a4fffe18674f22adc217",
+      "fingerprint": "3fa85e0e8a6e5271fc8e0b43337bcad5cf815290b69c4e76fc983f3f475c4d82",
       "available": true
     },
     {
@@ -786,6 +871,142 @@
       "available": true
     },
     {
+      "id": 6397379,
+      "title": "Romance Hangouts Enhanced",
+      "author": "Deceptious",
+      "summary": "A collection of quality-of-life updates and changes for the patch 2.1 Romance Hangouts Feature(s)This is an ongoing/wip project, starting with repeatable cuddle actions.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/romance-hangouts-enhanced2",
+      "publishedAt": "2026-09-21",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/73c5/6397379/crop_640x360/rhe.png",
+      "category": "Other Gameplay",
+      "fingerprint": "d81ca8d25d0af7908d29d97356f352848fd6ddc170a7ad5cef3b74c991edf276",
+      "available": true
+    },
+    {
+      "id": 6397403,
+      "title": "I Really Want To Stay At Your House - Judy [RHE]",
+      "author": "Deceptious",
+      "summary": "You can now pick whether Judy will have the short vanilla visit, or a longer stay (this mod): Longer stay last two days and includes all the Judy Romanced Enhanced features of schedule, hug, &amp; kiss options. [Requires Romance Hangouts Enhanced]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/i-really-want-to-stay-at-your-house-judy",
+      "publishedAt": "2026-09-21",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/7180/6397403/crop_640x360/stayj.png",
+      "category": "Judy Alvarez",
+      "fingerprint": "0022e3443180dbc5a4ec322e4d40c2a85aadf0be411b809d85dfe376ff7ab6c0",
+      "available": true
+    },
+    {
+      "id": 6397409,
+      "title": "I Really Want To Stay At Your House - Panam [RHE]",
+      "author": "Deceptious",
+      "summary": "You can now pick whether Panam will have the short vanilla visit, or a longer stay (this mod): Longer stay last two days and includes all the Panam Romanced Enhanced features of schedule, hug, &amp; kiss options. [Requires Romance Hangouts Enhanced]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/i-really-want-to-stay-at-your-house-panam",
+      "publishedAt": "2026-09-21",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/0047/6397409/crop_640x360/stayp.png",
+      "category": "Panam Palmer",
+      "fingerprint": "fc7f58266e6085b4d9e100d3841a8606612b82e47087ecda93e50333035bff02",
+      "available": true
+    },
+    {
+      "id": 6397411,
+      "title": "I Really Want To Stay At Your House - River [RHE]",
+      "author": "Deceptious",
+      "summary": "You can now pick whether River will have the short vanilla visit, or a longer stay (this mod): Longer stay last two days and includes all the River Romanced Enhanced features of schedule, hug, &amp; kiss options. [Requires Romance Hangouts Enhanced]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/i-really-want-to-stay-at-your-house-river",
+      "publishedAt": "2026-09-21",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/9944/6397411/crop_640x360/stayr.png",
+      "category": "River Ward",
+      "fingerprint": "8cf8b82d8001d71e599a926eb66da35fb8ded87444e94f29d11902121c5dfcf4",
+      "available": true
+    },
+    {
+      "id": 6397415,
+      "title": "I Really Want To Stay At Your House - Kerry [RHE]",
+      "author": "Deceptious",
+      "summary": "You can now pick whether Kerry will have the short vanilla visit, or a longer stay (this mod): Longer stay last two days and includes all the Kerry Romanced Enhanced features of schedule, hug, &amp; kiss options etc. [Requires Romance Hangouts Enhanced]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/i-really-want-to-stay-at-your-house-kerry",
+      "publishedAt": "2026-09-21",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/d43f/6397415/crop_640x360/stayk.png",
+      "category": "Kerry Eurodyne",
+      "fingerprint": "70b20dc3b06e6c3afd478e9d30b013fa0260f709bb9068ce25d067ed3c6bf8c8",
+      "available": true
+    },
+    {
+      "id": 6400348,
+      "title": "Aurore Romanced (Lady Marmalade) [DQC]",
+      "author": "Deceptious",
+      "summary": "Adds an opportunity to \"romance\" Aurore, after the events at the Black Sapphire.\"Voulez-vous coucher avec moi?\". Requires [Deceptious Quest Core]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/aurore-romanced-lady-marmalade",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/3399/6400348/crop_640x360/lm.png",
+      "category": "Japan disapproves",
+      "fingerprint": "67c5162155132c7786d2c75782dd9fdd756b33a317ca1c7f12110b933df115eb",
+      "available": true
+    },
+    {
+      "id": 6400382,
+      "title": "Flaming Crotch Man Romanced [DQC]",
+      "author": "Deceptious",
+      "summary": "Seems like he's doing much better now, want to find out how much better?",
+      "url": "https://mod.io/g/cyberpunk-2077/m/flaming-crotch-man-romanced",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/8970/6400382/crop_640x360/jr.png",
+      "category": "Japan disapproves",
+      "fingerprint": "c41acab16b503069e8218a98bedf39756d67288778bb2d488d128ccd85054ca5",
+      "available": true
+    },
+    {
+      "id": 6400387,
+      "title": "Parking Spots Enhanced [DQC]",
+      "author": "Deceptious",
+      "summary": "V's car will now respawn in a designated parking spot close to each apartment when staying there. Also works at Judy's apartment and Panam's camp. Requires [Deceptious Quest Core]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/parking-spots-enhanced1",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/bbbd/6400387/crop_640x360/pse.png",
+      "category": "Other Gameplay",
+      "fingerprint": "d26bb5ed421dcb270633026e20e53dcee212b8679e3838a5e3593c04e8048b64",
+      "available": true
+    },
+    {
       "id": 6402336,
       "title": "Air Traffic Dupe Fix",
       "author": "Deceptious",
@@ -888,6 +1109,23 @@
       "available": true
     },
     {
+      "id": 6414802,
+      "title": "Non-Canon Romances Enhanced [DQC]",
+      "author": "Deceptious",
+      "summary": "Adds animation, dialogue, and choice support for non-canon romances. Requires [Deceptious Quest Core] to also have a phone/text menu that allows toggling/enabling non-canon romances.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/non-canon-romances-enhanced",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/3412/6414802/crop_640x360/ncr.png",
+      "category": "Japan disapproves",
+      "fingerprint": "a0e4b707d1f0bf0c1aa640d853793f9d6f75fe4f67b1188cd85f89fef69c4661",
+      "available": true
+    },
+    {
       "id": 6424455,
       "title": "New Quest - Encore [DQC]",
       "author": "Deceptious",
@@ -902,6 +1140,23 @@
       "image": "https://thumb.modcdn.io/mods/30ac/6424455/crop_640x360/enc.png",
       "category": "Other Gameplay",
       "fingerprint": "8d3298d031e014f1a090352662237d20fe652da4b63844542340d5c557bdab3c",
+      "available": true
+    },
+    {
+      "id": 6424622,
+      "title": "Rita Wheeler Romanced [DQC]",
+      "author": "Deceptious",
+      "summary": "Adds a small new romance (hookup) with Rita Wheeler, the Mox bouncer. [Requires Deceptious Quest Core]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/rita-wheeler-romanced",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/c075/6424622/crop_640x360/rwr.png",
+      "category": "Japan disapproves",
+      "fingerprint": "b0caf56209ccbf520f5e93ffc5803716835627a31f05b2ccc86b53f11603962d",
       "available": true
     },
     {
@@ -1109,6 +1364,23 @@
       "available": true
     },
     {
+      "id": 6434087,
+      "title": "E3 - eyebrows with gap",
+      "author": "manavortex",
+      "summary": "Puts the gap into the eyebrow where it needs to be for the e3 cyberware",
+      "url": "https://mod.io/g/cyberpunk-2077/m/e3-eyebrows-with-gap2",
+      "publishedAt": "2026-10-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/b965/6434087/crop_640x360/preview.png",
+      "category": "V",
+      "fingerprint": "56bfcc74f8c2f5ede988b0b1000336bd1fe6a8df0a5b162322610e364e16caa5",
+      "available": true
+    },
+    {
       "id": 6434097,
       "title": "E3 Complexion - with make-up - femV",
       "author": "manavortex",
@@ -1225,6 +1497,23 @@
       "image": "https://thumb.modcdn.io/mods/6ce0/6445084/crop_640x360/ta.png",
       "category": "New Content",
       "fingerprint": "de9dd37469057d1a42c8eae41117eabd90f74c05f440c9ecdebed74adeeebddd",
+      "available": true
+    },
+    {
+      "id": 6447908,
+      "title": "Alex Romanced [DQC]",
+      "author": "Deceptious",
+      "summary": "Adds an opportunity to 'romance' Alex, at The Moth, during Birds with Broken Wings. [Requires Deceptious Quest Core]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/alex-romanced-dqc",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/a45e/6447908/crop_640x360/ar.png",
+      "category": "Japan disapproves",
+      "fingerprint": "97ab18f20b9958412ff0055ac3e4ab6def5e21cc35ae34e7c37f206323c1958a",
       "available": true
     },
     {
@@ -1534,6 +1823,23 @@
       "available": true
     },
     {
+      "id": 6463039,
+      "title": "Locations Unlocked - Hammer/HYM/Zen/Barghest [DQC]",
+      "author": "Deceptious",
+      "summary": "Allows you to enable, and teleport to, locations seen in the Half Year Montage, the locations seen in the Zen BD scenes, locations around The Hammer, and return to the Barghest bar/lab after Firestarter. [Requires Deceptious Quest Core]",
+      "url": "https://mod.io/g/cyberpunk-2077/m/locations-unlocked-hammerhymzen",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/329d/6463039/crop_640x360/lu.png",
+      "category": "Other Gameplay",
+      "fingerprint": "2afbc19a85fcc877e6bf7695b8fe446a475af0b89b0e2cffdb89cfca56ded21d",
+      "available": true
+    },
+    {
       "id": 6463106,
       "title": "- HoV - Christy Crown Hair FEM V",
       "author": "CyberVesna",
@@ -1636,6 +1942,23 @@
       "available": true
     },
     {
+      "id": 6470488,
+      "title": "Pulled down Glasses",
+      "author": "Silverlags",
+      "summary": "Pulled down glasses, for Photomode purposes",
+      "url": "https://mod.io/g/cyberpunk-2077/m/pulled-down-glasses",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/dc4e/6470488/crop_640x360/3402-1636073916-968473795.1.png",
+      "category": "Models and Textures",
+      "fingerprint": "7ec6500aaa5a049f2a3d990467cafe8f7720f0ad106ae54f5d7a566b5a20d57c",
+      "available": true
+    },
+    {
       "id": 6470497,
       "title": "Evelyn - High Class Escort",
       "author": "BONeill",
@@ -1650,6 +1973,23 @@
       "image": "https://thumb.modcdn.io/mods/f14b/6470497/crop_640x360/11941-1703970200-2019360231.png",
       "category": "Models and Textures",
       "fingerprint": "dae8bee5f7aafc1a7f51b12a6ad80bc9536960024a052ca40d0de41125838ac4",
+      "available": true
+    },
+    {
+      "id": 6470582,
+      "title": "Veteran Kurt Hansen",
+      "author": "BONeill",
+      "summary": "Gives Kurt Hansen a gray beard and a military undercut hairstyle",
+      "url": "https://mod.io/g/cyberpunk-2077/m/veteran-kurt-hansen",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/584d/6470582/crop_640x360/25282-1761423220-862720533.png",
+      "category": "Models and Textures",
+      "fingerprint": "1ec001289f890de4cff7553812f0500bd514f3d252729ff3443e0b09752dde91",
       "available": true
     },
     {
@@ -1718,6 +2058,40 @@
       "image": "https://thumb.modcdn.io/mods/2486/6470883/crop_640x360/28498-1774709917-161534174.png",
       "category": "Models and Textures",
       "fingerprint": "67bfa5e612e1f613c41de04a82cde80c75c29c9e27a361d05d4bc5ec74830296",
+      "available": true
+    },
+    {
+      "id": 6470910,
+      "title": "Meredith Stout Makeover",
+      "author": "BONeill",
+      "summary": "A face &amp; hair rework for Meredith Stout",
+      "url": "https://mod.io/g/cyberpunk-2077/m/meredith-stout-makeover",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/e567/6470910/crop_640x360/28854-1776011176-296589824.png",
+      "category": "Models and Textures",
+      "fingerprint": "ec0e46bd65e32d0e53ae40a701e651eaeeb0dd363bc37b939311df0ac29bb1d2",
+      "available": true
+    },
+    {
+      "id": 6470917,
+      "title": "Natural Californian Lighting Mod (SDR only)",
+      "author": "ctxrlsec",
+      "summary": "SDR only! - Lightweight and Beautiful World Lighting Overhaul",
+      "url": "https://mod.io/g/cyberpunk-2077/m/natural-californian-lighting-mod",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/5cd3/6470917/crop_640x360/9696.png",
+      "category": "Lighting and Weather",
+      "fingerprint": "221325461eb43d17d2ab407219397f02a2a151fe02b458bdd24168d37e1ad852",
       "available": true
     },
     {
@@ -1806,6 +2180,141 @@
       "available": true
     },
     {
+      "id": 6471819,
+      "title": "mossglyph_FORBIDDEN CODE Pose Pack",
+      "author": "offweather",
+      "summary": "A small pose pack for FEM that replaces the first eight poses in Photomode.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/mossglyph-forbidden-code-pose-pack",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/3b99/6471819/crop_640x360/glym_modpage_vault_forbiddencod.png",
+      "category": "Animations",
+      "fingerprint": "a53728e0773f21219ce9ce02f5c3efce8cf723d749d63fcc3f8f605731bdf672",
+      "available": true
+    },
+    {
+      "id": 6471905,
+      "title": "Johnny's Spare — Extra Malorian",
+      "author": "BriceaVision",
+      "summary": "Ask apartment Johnny for one spare Malorian Arms 3516. Get one early, or keep it with the Chippin’ In reward for a matching pair. Normal dual-wield requirements apply.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/johnnys-spare-extra-malorian",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/9d8a/6471905/crop_640x360/cover-extra-malorian.png",
+      "category": "Other Gameplay",
+      "fingerprint": "f1118ca8fc26a537852a954824c4b83ec78ffc0313288ca3738ab79b18fb43a7",
+      "available": true
+    },
+    {
+      "id": 6472289,
+      "title": "TELEPORTING CAR DISABLED",
+      "author": "The_Hobboo_of_Ferelden",
+      "summary": "Simple mod that disables the automatic teleportation of V's car when meeting Meredith Stout during The Pickup.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/teleporting-car-disabled",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/0867/6472289/crop_640x360/24378-1758307081-311518523.jpg",
+      "category": "Immersion",
+      "fingerprint": "06a063c12132bd9a0fdbf970a9990e1cefc010db99b707215ba10b119c2c0122",
+      "available": true
+    },
+    {
+      "id": 6472456,
+      "title": "E3 2018 Samurai Jacket",
+      "author": "SpookieCL",
+      "summary": "Restores the original look of the Samurai Jacket as seen in E3 2018.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/e3-2018-samurai-jacket",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/2f94/6472456/crop_640x360/e32018samuraijacket.png",
+      "category": "V",
+      "fingerprint": "b2439683415eb1f5a6e9b96c61ea2bb1efe7f4252276306785e0609fb259d3a0",
+      "available": true
+    },
+    {
+      "id": 6472566,
+      "title": "Essential - LOW SIGNAL Photo Mode Poses",
+      "author": "yuyu699",
+      "summary": "11 Poses ( M &amp; F / NPCs)",
+      "url": "https://mod.io/g/cyberpunk-2077/m/essential-low-signal-photomode-pose",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/296f/6472566/crop_640x360/smallbannercon.png",
+      "category": "Photo Mode",
+      "fingerprint": "a6d27e1b234a3a02fd78e7461a722528f29d59dd482e362a58a2b7d9cf480a9c",
+      "available": true
+    },
+    {
+      "id": 6472885,
+      "title": "eXed BDs - early SKIP button on quest BDs",
+      "author": "The_Hobboo_of_Ferelden",
+      "summary": "Unlocks the BD skip button right away on most quest-related Braindances. Bypasses all investigation prompts.(zen BDs not included)",
+      "url": "https://mod.io/g/cyberpunk-2077/m/exed-bds-early-skip-button-on-quest-bds",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/f68d/6472885/crop_640x360/exedc.png",
+      "category": "Other Gameplay",
+      "fingerprint": "048f1e11d6973e72e8d3947414be7ebaa8e678784852cff9a799d1c1950b7446",
+      "available": true
+    },
+    {
+      "id": 6473182,
+      "title": "Mewing Johnny Silverhand",
+      "author": "Resurgent77",
+      "summary": "Gives Johnny a Gigachad look",
+      "url": "https://mod.io/g/cyberpunk-2077/m/mewing-johnny-silverhand",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/c578/6473182/crop_640x360/cyberpunk2077c2020bycdprojektre.png",
+      "category": "Other Gameplay",
+      "fingerprint": "1ab5cc409ce1619f7db5ceafac103738712ad6432b3f41ce0848bf00ff8b0c3e",
+      "available": true
+    },
+    {
+      "id": 6473318,
+      "title": "Map Exit Lighting and HDR Fixes",
+      "author": "Sosuinepsixuyu",
+      "summary": "Fixes an issue where sometimes you get flashbanged upon exit from the map. Also fixes map colors with HDR enabled.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/map-exit-lighting-and-hdr-fixes",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/b506/6473318/crop_640x360/3739.png",
+      "category": "Other Gameplay",
+      "fingerprint": "b7ae3605eb75caec154a0123f3eafe1eacf460da2ee85736e8e000108bcf2a49",
+      "available": true
+    },
+    {
       "id": 6474033,
       "title": "Overclock Overheat",
       "author": "Seijax",
@@ -1857,6 +2366,55 @@
       "available": true
     },
     {
+      "id": 6476954,
+      "title": "Better Dex Limo Interior",
+      "author": "Akiway",
+      "summary": "Change the interior of Dexter DeShawn's limousine. Dark on the outside but bright on the inside, the exact opposite of Dex.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/better-dex-limo-interior",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/faac/6476954/crop_640x360/betterdexlimointerior.png",
+      "category": "Models and Textures",
+      "fingerprint": "0203e77ad876e1a260db614bd5318801b86c38285329f6f565cc3766f613c0c4",
+      "available": true
+    },
+    {
+      "id": 6478861,
+      "title": "Haircut_003",
+      "author": "B1W",
+      "summary": "Haircut for female v that replaces hair number 35 w/ a bit of physics",
+      "url": "https://mod.io/g/cyberpunk-2077/m/haircut-003",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/2979/6478861/crop_640x360/e206cf04-7aac-4d84-afe2-83fc231.jpg",
+      "category": "Models and Textures",
+      "fingerprint": "accf833f96e34221c9191ea747b14138165fbe9d06f09401591b3f7193f74e4d",
+      "available": true
+    },
+    {
+      "id": 6479472,
+      "title": "Quick Weapon Select",
+      "author": "Pobbly",
+      "summary": "Controller players! Instantly select weapons and gadgets without using the weapon wheel.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/quick-weapon-select",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/30ae/6479472/crop_640x360/thumbnail3.png",
+      "category": "Combat",
+      "fingerprint": "f0369258cf3881cef16fccfb9d6a1ffaf0898e390b6dd5e95ed65b4e14761196",
+      "available": true
+    },
+    {
       "id": 6481578,
       "title": "Unlimited Reserve Ammo (Keep Reloading)",
       "author": "SvenVH",
@@ -1872,9 +2430,303 @@
       "category": "Combat",
       "fingerprint": "4d12bc6bce6d15e0fe512144b89576285a853a948016943e5f30b3aa6cf6a6eb",
       "available": true
+    },
+    {
+      "id": 6483167,
+      "title": "Curvy Panam Palmer",
+      "author": "R41K4G3",
+      "summary": "Curvy version of Panam Palmer",
+      "url": "https://mod.io/g/cyberpunk-2077/m/curvy-panam-palmer",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5"
+      ],
+      "image": "https://thumb.modcdn.io/mods/cbe5/6483167/crop_640x360/13643-1710495942-678990275.jpeg",
+      "category": "Panam Palmer",
+      "fingerprint": "5c34f3be778ef3e6dc0252a5c278478000c0fbae67adbac7504b5f213d2d1249",
+      "available": true
+    },
+    {
+      "id": 6486486,
+      "title": "Persistent Corpses",
+      "author": "Saekoto",
+      "summary": "Changes the settings for corpses to stay longer.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/persistent-corpses",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/c2b7/6486486/crop_640x360/thumbnail.jpg",
+      "category": "Other Gameplay",
+      "fingerprint": "78657006f1a220eb81fed2293cfcbd0d8fa864263c5ac3cb33081da6a7d7741b",
+      "available": true
+    },
+    {
+      "id": 6487259,
+      "title": "Momentum",
+      "author": "Saekoto",
+      "summary": "Slide sideways and back, longer slides, smoother dodge and dash, aim and sprint without slowing down, shorter landing stuns.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/momentum",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/24be/6487259/crop_640x360/thumbnail.jpg",
+      "category": "Other Gameplay",
+      "fingerprint": "bb2df639f140c6ac74ed2bbc574934f27221faaa77cf73fb42ce188880fd6c57",
+      "available": true
+    },
+    {
+      "id": 6493277,
+      "title": "GONKED ID - Terjemahan Indonesia (Patch 2.5)",
+      "author": "MaxTryyy",
+      "summary": "Terjemahan penuh ke bahasa Indonesia pada patch 2.5! Semua istilah Inggris dan ikonik dalam game tidak diterjemahkan, dibuat senatural mungkin sesuai karakter in-game",
+      "url": "https://mod.io/g/cyberpunk-2077/m/gonked-id",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5"
+      ],
+      "image": "https://thumb.modcdn.io/mods/b5a9/6493277/crop_640x360/gonkedid.png",
+      "category": "Other Gameplay",
+      "fingerprint": "3474a90778b398b3594cf31eecac3b9253a79957b39013ab4bd8866464c222d8",
+      "available": true
+    },
+    {
+      "id": 6495132,
+      "title": "Vik's Surgical Glove Animation Fix",
+      "author": "CozyToby",
+      "summary": "Restores the mechanical animations of Viktor’s surgical glove during your first cyberware installation. Moving claws, articulated mechanisms, and a ripperdoc whose tools finally do more than make noises.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/viks-surgical-glove-animation-fix",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/b08a/6495132/crop_640x360/vikssurgicalgloveanimationfix.png",
+      "category": "Other Gameplay",
+      "fingerprint": "d674422c592c43e43121d61db3f1c84d46bbec5e6a8342125a172f7af7bee12a",
+      "available": true
+    },
+    {
+      "id": 6499926,
+      "title": "Evelyn's Vigil - Columbarium",
+      "author": "LordShen5701",
+      "summary": "Judy's been busy laying down Evelyn's things in memoriam.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/evelyns-vigil-columbarium",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/a131/6499926/crop_640x360/screenshot2026-11-02185547.png",
+      "category": "Judy Alvarez",
+      "fingerprint": "45af406046fb6880acc409b1c5e39828d6ea8ed26b3d489ddd5dc59e400aca03",
+      "available": true
+    },
+    {
+      "id": 6508132,
+      "title": "- HoV - Braid Crown Hair FEM V",
+      "author": "CyberVesna",
+      "summary": "Find yourself in a very Slavic time of your life by using this Braid Crown Hair! Mod is replacing NO.16 hairstyle for Female V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hov-braid-crown-hair-fem-v",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/2df5/6508132/crop_640x360/christy_haircover_modio.png",
+      "category": "V",
+      "fingerprint": "2ce9663f312d2a50324a30ef20e81fe573070783736945892feec8d40d74da38",
+      "available": true
+    },
+    {
+      "id": 6518355,
+      "title": "- HoV - Talia Yang Hair with Physics FEM V",
+      "author": "CyberVesna",
+      "summary": "Hair inspired by Talia Yang from Edgerunners 2. Mod is replacing NO.17 hairstyle for Female V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hov-talia-yang-hair-with-physics-fem-v",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/1a85/6518355/crop_640x360/taliamodio.jpg",
+      "category": "V",
+      "fingerprint": "cf4fff02f5c4ab5991710fc31e5143ef9f4088ebc8229711d279e1305b4354e2",
+      "available": true
+    },
+    {
+      "id": 6518419,
+      "title": "- HoV - Firestarter Hair with Physics FEM V",
+      "author": "CyberVesna",
+      "summary": "Be a firestarter, work a little harder, get all fired up, burn it down like you're a firestarter. The mod replaces the NO.18 hairstyle for Female V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hov-firestarter-hair-with-physics-fem-v",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/53fa/6518419/crop_640x360/akali_hair_modio.jpg",
+      "category": "V",
+      "fingerprint": "ff1ac8692de75b58f743941b021156f40ee36bf1545b3cb86b2b32c852a844de",
+      "available": true
+    },
+    {
+      "id": 6518490,
+      "title": "- HoV - Beat Drop Hair FEM V",
+      "author": "CyberVesna",
+      "summary": "Beat drop, beat-beat drop! The mod replaces the NO.19 hairstyle for Female V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hov-beat-drop-hair-fem-v",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/86fc/6518490/crop_640x360/kaisa_hairmodiopng.jpg",
+      "category": "V",
+      "fingerprint": "191b49374ec9f72b490e618c9f8c1a875138ee11a5d147b92a2dd53bf80b8889",
+      "available": true
+    },
+    {
+      "id": 6520410,
+      "title": "- HoV - Geralt of Rivia Hair with Physics MALE V",
+      "author": "CyberVesna",
+      "summary": "Join the path and save everyone from the White Frost. The mod replaces the NO.12 hairstyle for Male V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hov-geralt-of-rivia-hair-with-physics-male-v",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/c9ab/6520410/crop_640x360/geralt_haircovermodiopng.jpg",
+      "category": "Our team loves it (Highlights)",
+      "fingerprint": "e0fa9f778a90ed9fccd127d85d3cad997a18729f89b26850956fb9754fc2d4d9",
+      "available": true
+    },
+    {
+      "id": 6554415,
+      "title": "AXL Bundle - Shared Resources",
+      "author": "XuFan",
+      "summary": "Shared ArchiveXL Bundle resources required by compatible mods, including certain CCXL hairstyles. Install and enable when listed as a dependency. Early release; not the full ArchiveXL plugin.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/axl-bundle-shared-resources",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/7df0/6554415/crop_640x360/cover_512_288.png",
+      "category": "Hairstyles",
+      "fingerprint": "62f721806794f538d8017e4480b6d7e5dd1bb522ef61a18eb58d6626389744ba",
+      "available": true
+    },
+    {
+      "id": 6499840,
+      "title": "Apogee — David Martinez Edition",
+      "author": "TheMysteerion",
+      "summary": "Unleash the full potential of the Militech Apogee Sandevistan with extreme time dilation, extended duration and near-instant cooldown. Inspired by David Martinez from Cyberpunk: Edgerunners.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/apogee-david-martinez-edition",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/25b1/6499840/crop_640x360/ncxutlr5.png",
+      "category": "Cyberware",
+      "fingerprint": "a8560f7d80c5160e311e1503b06361f989abd84188083244ee9c1633d8a363c3",
+      "available": true
+    },
+    {
+      "id": 6502864,
+      "title": "Bunny Rebecca on Samurai Jacket",
+      "author": "KustomplexYT",
+      "summary": "Simple texture replacing the samurai logo on Johnny's jacket with a bunny girl Rebecca. Who doesn't want that?",
+      "url": "https://mod.io/g/cyberpunk-2077/m/bunny-rebecca-on-samurai-jacket",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/c9e8/6502864/crop_640x360/12781-1706993996-1095366757.png",
+      "category": "Other Characters",
+      "fingerprint": "f7cf783d70462ffc818d49b263f6fb992ba58d8c8f4b96a78ae2050820e6f6c8",
+      "available": true
     }
   ],
   "days": [
+    {
+      "date": "2026-12-08",
+      "new": [
+        6222921,
+        6374405,
+        6374828,
+        6374850,
+        6374863,
+        6397379,
+        6397403,
+        6397409,
+        6397411,
+        6397415,
+        6400348,
+        6400382,
+        6400387,
+        6414802,
+        6424622,
+        6434087,
+        6447908,
+        6463039,
+        6470488,
+        6470582,
+        6470910,
+        6470917,
+        6471819,
+        6471905,
+        6472289,
+        6472456,
+        6472566,
+        6472885,
+        6473182,
+        6473318,
+        6476954,
+        6478861,
+        6479472,
+        6483167,
+        6486486,
+        6487259,
+        6493277,
+        6495132,
+        6499926,
+        6508132,
+        6518355,
+        6518419,
+        6518490,
+        6520410,
+        6554415,
+        6499840,
+        6502864
+      ],
+      "updated": [
+        6311823,
+        6386187,
+        6387623,
+        6387640,
+        6387644,
+        6387649,
+        6387806,
+        6387815,
+        6387817,
+        6387818,
+        6387819
+      ]
+    },
     {
       "date": "2026-12-02",
       "baseline": true,
