@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T01:51:35.557Z",
+  "checkedAt": "2026-12-09T14:52:28.070Z",
   "mods": [
     {
       "id": 6222921,
@@ -2145,6 +2145,22 @@
       "fingerprint": "048f1e11d6973e72e8d3947414be7ebaa8e678784852cff9a799d1c1950b7446"
     },
     {
+      "id": 6473130,
+      "title": "Real Vendor Names",
+      "author": "djkovrik",
+      "summary": "Replaces generic vendor labels on the world map with actual vendor and shop names.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/real-vendor-names",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/5b00/6473130/crop_640x360/thumb.png",
+      "category": "User Interface (UI)",
+      "fingerprint": "56035c849468ac37933e84b0315bc8894741582852a29e60d0ddaedda3878a90"
+    },
+    {
       "id": 6473182,
       "title": "Mewing Johnny Silverhand",
       "author": "Resurgent77",
@@ -2241,6 +2257,38 @@
       "fingerprint": "0203e77ad876e1a260db614bd5318801b86c38285329f6f565cc3766f613c0c4"
     },
     {
+      "id": 6478536,
+      "title": "LONGER LOCKDOWN - Act 1 Extended (lite)",
+      "author": "The_Hobboo_of_Ferelden",
+      "summary": "Immersive extension to Act 1. V can now grind those eddies to pay Vik upfront. Or try using their ride as collateral. No more leaving Jackie hanging in front of your megabuilding just to do some gigs. Make Watson feel like a long tutorial area.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/longer-lockdown-act-1-extended",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/fdca/6478536/crop_640x360/meetmeatkabuki.jpg",
+      "category": "Immersion",
+      "fingerprint": "a495e5778556b42e389318eb05e9c9f7d8cf5813dd7c3dc08bfb6dd701e65060"
+    },
+    {
+      "id": 6478614,
+      "title": "SYNOPSIZED SILVERHAND - 2x faster interlude",
+      "author": "The_Hobboo_of_Ferelden",
+      "summary": "A very subjective (and slightly aggressive) EXPERIMENTAL EDITS for the interlude mission, \"Love Like Fire.\" Includes a skip button to just skip the whole thing.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/synopsized-silverhand-2x-faster-interlude",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/2e81/6478614/crop_640x360/29092-1776841359-10148265091.jpg",
+      "category": "Johnny Silverhand",
+      "fingerprint": "8d8c23094eec2937a950a966fb9fafd060391ac767d16f9a121634429c9c3a17"
+    },
+    {
       "id": 6478861,
       "title": "Haircut_003",
       "author": "B1W",
@@ -2269,6 +2317,22 @@
       "image": "https://thumb.modcdn.io/mods/30ae/6479472/crop_640x360/thumbnail3.png",
       "category": "Combat",
       "fingerprint": "f0369258cf3881cef16fccfb9d6a1ffaf0898e390b6dd5e95ed65b4e14761196"
+    },
+    {
+      "id": 6481375,
+      "title": "TAKEMUTED - Reject Takemura's holocalls",
+      "author": "The_Hobboo_of_Ferelden",
+      "summary": "Reject Takemura's calls for missions, Playing for Time, Down the Street, Gimme Danger, and Play It Safe. Once rejected, he'll call again after a couple of days. V can also call back to get the call they missed AFTER rejecting the specific call at lea",
+      "url": "https://mod.io/g/cyberpunk-2077/m/takemuted-reject-takemuras-holocalls",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/21bf/6481375/crop_640x360/take2.jpg",
+      "category": "Goro Takemura",
+      "fingerprint": "7b62e4b9415df0e65897cf262c6ed875c130253b07a961133cff1eb570af86ad"
     },
     {
       "id": 6481578,
@@ -2364,6 +2428,70 @@
       "fingerprint": "45af406046fb6880acc409b1c5e39828d6ea8ed26b3d489ddd5dc59e400aca03"
     },
     {
+      "id": 6501136,
+      "title": "Hobo's El Coyote Dumpster crib",
+      "author": "The_Hobboo_of_Ferelden",
+      "summary": "Visit one of my digs by El Coyote. :)",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hobos-el-coyote-dumpster-crib",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/a611/6501136/crop_640x360/hoboyote2.jpg",
+      "category": "New Content",
+      "fingerprint": "27eb72014caf81d7ed63e3a36891b89d97a876fa32a4682cf9e0da1498b86030"
+    },
+    {
+      "id": 6501835,
+      "title": "Better Johnny Interjection",
+      "author": "moonknight93",
+      "summary": "This mod plays Johnny's introduction of Rogue right before the Player can interact with her.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/better-johnny-interjection",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/f26f/6501835/crop_640x360/photomode_03112026_152107.png",
+      "category": "Johnny Silverhand",
+      "fingerprint": "12f927f718827c2a278b62333f0cfc01596eb150fc0e631a6c6efdb4502d7d27"
+    },
+    {
+      "id": 6505661,
+      "title": "Limited HUD",
+      "author": "djkovrik",
+      "summary": "Explore Night City with a quieter HUD. Zoom in to check your route, draw a weapon to see your combat gear or get behind the wheel to follow your current objective.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/limited-hud",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/66b0/6505661/crop_640x360/logo.png",
+      "category": "User Interface (UI)",
+      "fingerprint": "4e5f9f46e5eea9653d41be45889e27108e3859cd1bec17b74e4203ad6e0dbeea"
+    },
+    {
+      "id": 6507338,
+      "title": "Let's Fully Talk 'bout a Revolution",
+      "author": "moonknight93",
+      "summary": "This mods let's you fully exhaust the optional lines of dialogue during the quest \"Talkin' 'bout a Revolution\", before Maiko enters the scene",
+      "url": "https://mod.io/g/cyberpunk-2077/m/lets-fully-talk-bout-a-revolution",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/a2f9/6507338/crop_640x360/cattura.jpg",
+      "category": "Judy Alvarez",
+      "fingerprint": "d5bd12704c3b14957625130cef19a02f6e703eae898778c86cc9ef46a78a5b66"
+    },
+    {
       "id": 6508132,
       "title": "- HoV - Braid Crown Hair FEM V",
       "author": "CyberVesna",
@@ -2378,6 +2506,22 @@
       "image": "https://thumb.modcdn.io/mods/2df5/6508132/crop_640x360/christy_haircover_modio.png",
       "category": "V",
       "fingerprint": "2ce9663f312d2a50324a30ef20e81fe573070783736945892feec8d40d74da38"
+    },
+    {
+      "id": 6518044,
+      "title": "EasyTrainer Lite",
+      "author": "Avi6482",
+      "summary": "The controller-first trainer for console: NoClip, god mode, teleports to 2,000+ places, spawn any vehicle, give any weapon or item, weapon tuning, game facts, time controls and more. Open with D-pad Right + B.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/easytrainer-lite",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/90f3/6518044/crop_640x360/01_main.1.png",
+      "category": "Other Gameplay",
+      "fingerprint": "eb97e20dc626545f0cdacd0052ca9b5f6b8dcbc9b42865634b59d6399cacd59f"
     },
     {
       "id": 6518355,
@@ -2426,6 +2570,54 @@
       "image": "https://thumb.modcdn.io/mods/86fc/6518490/crop_640x360/kaisa_hairmodiopng.jpg",
       "category": "V",
       "fingerprint": "191b49374ec9f72b490e618c9f8c1a875138ee11a5d147b92a2dd53bf80b8889"
+    },
+    {
+      "id": 6519590,
+      "title": "No crowd panic from using devices",
+      "author": "anygoodname",
+      "summary": "Immersion patch: No more false crowd panic or combat form using vending machines, computers, doors, access points, etc.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/no-false-panic-from-using-devices",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/30eb/6519590/crop_640x360/head.png",
+      "category": "Other Gameplay",
+      "fingerprint": "5ee61c3ca8036ade2d4e6aecee8c1c9629623616f112f877fd3f0a928370b8bf"
+    },
+    {
+      "id": 6519614,
+      "title": "No crowd panic from stealth activity",
+      "author": "anygoodname",
+      "summary": "Immersion patch: No more crowd panic caused by stealth grab takedowns or body pickups.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/no-crowd-panic-from-stealth-activity",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/cf12/6519614/crop_640x360/head.1.png",
+      "category": "Other Gameplay",
+      "fingerprint": "2f9cd4af06bfa0c3446c1cab089e11ee29c8ed7c98d4fb493dae4234159b9fe1"
+    },
+    {
+      "id": 6519668,
+      "title": "World Map Untrack Fix",
+      "author": "anygoodname",
+      "summary": "Allows to untrack quests and fixes a bug preventing untracking Point of Interest markers in the Map menu.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/world-map-untrack-fix",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/a308/6519668/crop_640x360/head.png",
+      "category": "Other Gameplay",
+      "fingerprint": "b7d040ea7e1d6eba53f49ad8dad357bbafa304573f923beaa5f8f66d72552917"
     },
     {
       "id": 6520410,
