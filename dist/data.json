@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T15:30:08.256Z",
+  "checkedAt": "2026-12-09T01:51:35.557Z",
   "mode": "tracked",
   "sourceNote": "Console catalog checked through the mod.io API. New and updated dates are first observed UTC dates, not guaranteed release dates. The first successful check is a baseline.",
   "mods": [
@@ -2432,21 +2432,6 @@
       "available": true
     },
     {
-      "id": 6483167,
-      "title": "Curvy Panam Palmer",
-      "author": "R41K4G3",
-      "summary": "Curvy version of Panam Palmer",
-      "url": "https://mod.io/g/cyberpunk-2077/m/curvy-panam-palmer",
-      "publishedAt": "2026-12-08",
-      "platforms": [
-        "PS5"
-      ],
-      "image": "https://thumb.modcdn.io/mods/cbe5/6483167/crop_640x360/13643-1710495942-678990275.jpeg",
-      "category": "Panam Palmer",
-      "fingerprint": "5c34f3be778ef3e6dc0252a5c278478000c0fbae67adbac7504b5f213d2d1249",
-      "available": true
-    },
-    {
       "id": 6486486,
       "title": "Persistent Corpses",
       "author": "Saekoto",
@@ -2659,6 +2644,21 @@
       "category": "Other Characters",
       "fingerprint": "f7cf783d70462ffc818d49b263f6fb992ba58d8c8f4b96a78ae2050820e6f6c8",
       "available": true
+    },
+    {
+      "id": 6483167,
+      "title": "Curvy Panam Palmer",
+      "author": "R41K4G3",
+      "summary": "Curvy version of Panam Palmer",
+      "url": "https://mod.io/g/cyberpunk-2077/m/curvy-panam-palmer",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5"
+      ],
+      "image": "https://thumb.modcdn.io/mods/cbe5/6483167/crop_640x360/13643-1710495942-678990275.jpeg",
+      "category": "Panam Palmer",
+      "fingerprint": "5c34f3be778ef3e6dc0252a5c278478000c0fbae67adbac7504b5f213d2d1249",
+      "available": false
     }
   ],
   "days": [
