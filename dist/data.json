@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T05:43:23.422Z",
+  "checkedAt": "2026-12-10T22:45:41.546Z",
   "mode": "tracked",
   "sourceNote": "Console catalog checked through the mod.io API. New and updated dates are first observed UTC dates, not guaranteed release dates. The first successful check is a baseline.",
   "mods": [
@@ -2247,6 +2247,21 @@
       "available": true
     },
     {
+      "id": 6472464,
+      "title": "Chain Top",
+      "author": "VeegeeAlvarez",
+      "summary": "A simple chain top for V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/chain-top",
+      "publishedAt": "2026-12-10",
+      "platforms": [
+        "PS5"
+      ],
+      "image": "https://thumb.modcdn.io/mods/795a/6472464/crop_640x360/title_collage_w.jpg",
+      "category": "V",
+      "fingerprint": "6aed514a468444bc2163c71e58099ce486cfdab11ea83944b7d7cc1748cdd49c",
+      "available": true
+    },
+    {
       "id": 6472566,
       "title": "Essential - LOW SIGNAL Photo Mode Poses",
       "author": "yuyu699",
@@ -2667,23 +2682,6 @@
       "available": true
     },
     {
-      "id": 6518044,
-      "title": "EasyTrainer Lite",
-      "author": "Avi6482",
-      "summary": "The controller-first trainer for console: NoClip, god mode, teleports to 2,000+ places, spawn any vehicle, give any weapon or item, weapon tuning, game facts, time controls and more. Open with D-pad Right + B.",
-      "url": "https://mod.io/g/cyberpunk-2077/m/easytrainer-lite",
-      "publishedAt": "2026-12-09",
-      "platforms": [
-        "PS5",
-        "Switch 2",
-        "Xbox Series"
-      ],
-      "image": "https://thumb.modcdn.io/mods/90f3/6518044/crop_640x360/01_main.1.png",
-      "category": "Other Gameplay",
-      "fingerprint": "eb97e20dc626545f0cdacd0052ca9b5f6b8dcbc9b42865634b59d6399cacd59f",
-      "available": true
-    },
-    {
       "id": 6518355,
       "title": "- HoV - Talia Yang Hair with Physics FEM V",
       "author": "CyberVesna",
@@ -2820,6 +2818,40 @@
       "available": true
     },
     {
+      "id": 6565459,
+      "title": "Firestarter - Reverse Mohawk",
+      "author": "Framepunk",
+      "summary": "Replaces Hairstyle 54 ( Maelstrom Mohawk) with a 90s punk reverse mohawk for Masc V.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/firestarter-reverse-mohawk",
+      "publishedAt": "2026-12-10",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/d198/6565459/crop_640x360/photomode_30112026_211445.png",
+      "category": "V",
+      "fingerprint": "3b82c10543140be77a174d6fb20a88c1ad1390cd3128b6cc14da6393f21cc5ae",
+      "available": true
+    },
+    {
+      "id": 6568333,
+      "title": "Rogue Lookat Fix - Never Fade Away",
+      "author": "moonknight93",
+      "summary": "Adds Lookat targets for Rogue during the ending scene of Never Fade Away, so that she doesn't look into the void when talking with Johnny",
+      "url": "https://mod.io/g/cyberpunk-2077/m/rogue-lookat-fix-never-fade-away",
+      "publishedAt": "2026-12-10",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/f090/6568333/crop_640x360/cattura.jpg",
+      "category": "Rogue Amendiares",
+      "fingerprint": "f00e921d8c1129594f44475f3371c050ff9061bd7f029ba80bff368af4a13fb9",
+      "available": true
+    },
+    {
       "id": 6499840,
       "title": "Apogee — David Martinez Edition",
       "author": "TheMysteerion",
@@ -2850,6 +2882,23 @@
       "available": true
     },
     {
+      "id": 6518044,
+      "title": "EasyTrainer Lite",
+      "author": "Avi6482",
+      "summary": "The controller-first trainer for console: NoClip, god mode, teleports to 2,000+ places, spawn any vehicle, give any weapon or item, weapon tuning, game facts, time controls and more. Open with D-pad Right + B.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/easytrainer-lite",
+      "publishedAt": "2026-12-09",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/90f3/6518044/crop_640x360/01_main.1.png",
+      "category": "Other Gameplay",
+      "fingerprint": "eb97e20dc626545f0cdacd0052ca9b5f6b8dcbc9b42865634b59d6399cacd59f",
+      "available": false
+    },
+    {
       "id": 6483167,
       "title": "Curvy Panam Palmer",
       "author": "R41K4G3",
@@ -2866,6 +2915,15 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-10",
+      "new": [
+        6472464,
+        6565459,
+        6568333
+      ],
+      "updated": []
+    },
     {
       "date": "2026-12-09",
       "new": [
