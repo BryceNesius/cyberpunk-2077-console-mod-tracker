@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T05:52:47.589Z",
+  "checkedAt": "2026-12-17T13:05:26.900Z",
   "mode": "tracked",
   "sourceNote": "Console catalog checked through the mod.io API. New and updated dates are first observed UTC dates, not guaranteed release dates. The first successful check is a baseline.",
   "mods": [
@@ -119,7 +119,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/446f/6312697/crop_640x360/convo_skill_check_scaling_heade.jpg",
       "category": "Other Gameplay",
-      "fingerprint": "e152f8855d3d588644ff3f3255f65f825b21537949e3e295fa862ebff8c4cc22",
+      "fingerprint": "2c3276e9390244c4abd3bf08f9ca4a1581170c8c77d34846c57c7cb02b601231",
       "available": true
     },
     {
@@ -1925,6 +1925,23 @@
       "available": true
     },
     {
+      "id": 6464854,
+      "title": "Ciri Hair (Replaces 48)",
+      "author": "manavortex",
+      "summary": "A port of Ciri's hair from The Witcher. With dangle physics - only for femV",
+      "url": "https://mod.io/g/cyberpunk-2077/m/ciri-hair-with-physics",
+      "publishedAt": "2026-10-19",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/7520/6464854/crop_640x360/preview.png",
+      "category": "Models and Textures",
+      "fingerprint": "59f0dce6e059758437217ee8ff1591740e097ca860333ebf471de93d33abe9a9",
+      "available": true
+    },
+    {
       "id": 6464864,
       "title": "Borg Malorian Restored",
       "author": "Seijax",
@@ -1990,6 +2007,23 @@
       "image": "https://thumb.modcdn.io/mods/584d/6470582/crop_640x360/25282-1761423220-862720533.png",
       "category": "Models and Textures",
       "fingerprint": "1ec001289f890de4cff7553812f0500bd514f3d252729ff3443e0b09752dde91",
+      "available": true
+    },
+    {
+      "id": 6470615,
+      "title": "NCPD Uniform 2.0",
+      "author": "BONeill",
+      "summary": "Changes the uniforms of patrol officers and V",
+      "url": "https://mod.io/g/cyberpunk-2077/m/ncpd-uniform-20",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/956f/6470615/crop_640x360/25282-1761416082-698762101.png",
+      "category": "Models and Textures",
+      "fingerprint": "0272cef88fba4e7a9dd20592ed1117198fd98637f944a1ef46f6c2a4e31a880a",
       "available": true
     },
     {
@@ -2180,6 +2214,23 @@
       "available": true
     },
     {
+      "id": 6471446,
+      "title": "Halloween Pumpkin Axe - Tomahawk Replacer",
+      "author": "jasondunna",
+      "summary": "Replaces the Tomahawk's appearance with this Halloween themed axe.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/halloween-pumpkin-axe-tomahawk-replacer",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/6b00/6471446/crop_640x360/1.png",
+      "category": "Models and Textures",
+      "fingerprint": "4d7681a624b4d1fb7c7d4b1a3aa94871b4432a5738323baef596874038bceec0",
+      "available": true
+    },
+    {
       "id": 6471819,
       "title": "mossglyph_FORBIDDEN CODE Pose Pack",
       "author": "offweather",
@@ -2347,6 +2398,23 @@
       "available": true
     },
     {
+      "id": 6473329,
+      "title": "Nola Dreamer's Backless dress Enigma (replacer)",
+      "author": "NolaDreamer",
+      "summary": "A dress available in 6 colors, which will replace Hanako’s dress.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/nola-dreamers-backless-dress-enigma-replacer",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/f03d/6473329/crop_640x360/banner_modio.2.png",
+      "category": "Clothing",
+      "fingerprint": "0b0277a10f861c181a8b9adf9bc30dc75d13edcac1d2bbfce763156fe63cb589",
+      "available": true
+    },
+    {
       "id": 6474033,
       "title": "Overclock Overheat",
       "author": "Seijax",
@@ -2398,6 +2466,23 @@
       "available": true
     },
     {
+      "id": 6474861,
+      "title": "Max My Attributes",
+      "author": "dnbnhlp",
+      "summary": "Get a free attribute point every time an attribute reaches 4, 8, 12 or 16 (Technical Ability: 5, 10, 15), so all five attributes hit 20 by level 60. Works on any save, no respec needed.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/max-my-attributes",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/2dcb/6474861/crop_640x360/15707-1720631339-386731065.jpg",
+      "category": "Other Gameplay",
+      "fingerprint": "2ad2e7a486fc02ad50d66f08128e4cf5e50767f7a959a23efd20e1a2f383b71d",
+      "available": true
+    },
+    {
       "id": 6476954,
       "title": "Better Dex Limo Interior",
       "author": "Akiway",
@@ -2412,6 +2497,23 @@
       "image": "https://thumb.modcdn.io/mods/faac/6476954/crop_640x360/betterdexlimointerior.png",
       "category": "Models and Textures",
       "fingerprint": "0203e77ad876e1a260db614bd5318801b86c38285329f6f565cc3766f613c0c4",
+      "available": true
+    },
+    {
+      "id": 6478110,
+      "title": "Pure Judy - Head - Makeup - Hair",
+      "author": "Mn0w",
+      "summary": "New custom head for Judy. Includes: Custom Head, Hair, Complextion, Makeup, and Modular Options.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/pure-judy-head-makeup-hair",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/91ca/6478110/crop_640x360/1.2.jpg",
+      "category": "Models and Textures",
+      "fingerprint": "748bef729dcafe5c325efea81b4587311742e61b46ca2e5157b0ccc139ce2369",
       "available": true
     },
     {
@@ -2581,6 +2683,23 @@
       "available": true
     },
     {
+      "id": 6499840,
+      "title": "Apogee — David Martinez Edition",
+      "author": "TheMysteerion",
+      "summary": "Unleash the full potential of the Militech Apogee Sandevistan with extreme time dilation, extended duration and near-instant cooldown. Inspired by David Martinez from Cyberpunk: Edgerunners.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/apogee-david-martinez-edition",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/25b1/6499840/crop_640x360/ncxutlr5.png",
+      "category": "Cyberware",
+      "fingerprint": "d98372ef1b23879a8e3b589e46548f0f75de64d9b86113c192555638c4648416",
+      "available": true
+    },
+    {
       "id": 6499926,
       "title": "Evelyn's Vigil - Columbarium",
       "author": "LordShen5701",
@@ -2614,6 +2733,23 @@
       "available": true
     },
     {
+      "id": 6501796,
+      "title": "Immersive Delamain",
+      "author": "S1nonim",
+      "summary": "Adds some immersion when traveling in Delamain taxi. V now actually interact with Delamain socket port with a prompt. Also adds more than 40 new dialogues.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/immersive-delamain",
+      "publishedAt": "2026-12-08",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/235d/6501796/crop_640x360/picsart_25-09-19_08-50-01-464.jpg",
+      "category": "Animations",
+      "fingerprint": "7d0b2f50968aaa93dd17b63607ef9c24d661cc4302cb3398e66a777356722d6d",
+      "available": true
+    },
+    {
       "id": 6501835,
       "title": "Better Johnny Interjection",
       "author": "moonknight93",
@@ -2628,6 +2764,22 @@
       "image": "https://thumb.modcdn.io/mods/f26f/6501835/crop_640x360/photomode_03112026_152107.png",
       "category": "Johnny Silverhand",
       "fingerprint": "12f927f718827c2a278b62333f0cfc01596eb150fc0e631a6c6efdb4502d7d27",
+      "available": true
+    },
+    {
+      "id": 6503085,
+      "title": "Sleeves",
+      "author": "djkovrik",
+      "summary": "Sleeves lets you control which clothing items keep their sleeves visible in first-person view.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/sleeves",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/0671/6503085/crop_640x360/ttt.png",
+      "category": "Models and Textures",
+      "fingerprint": "6d61de2995c1441398d2efb703f89f393d99f7b358db781b1b4c3a3be02202aa",
       "available": true
     },
     {
@@ -2801,6 +2953,23 @@
       "available": true
     },
     {
+      "id": 6540898,
+      "title": "Bearded River Ward",
+      "author": "BONeill",
+      "summary": "Gives River Ward a black beard",
+      "url": "https://mod.io/g/cyberpunk-2077/m/bearded-river-ward",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/3744/6540898/crop_640x360/11941-1703970200-2019360231.png",
+      "category": "Models and Textures",
+      "fingerprint": "b6910e90a646c5ad1c6ad3f553e502bd564bad48228a76d2d02634aa94b2d2fa",
+      "available": true
+    },
+    {
       "id": 6554415,
       "title": "AXL Bundle - Shared Resources",
       "author": "XuFan",
@@ -2852,18 +3021,71 @@
       "available": true
     },
     {
-      "id": 6499840,
-      "title": "Apogee — David Martinez Edition",
-      "author": "TheMysteerion",
-      "summary": "Unleash the full potential of the Militech Apogee Sandevistan with extreme time dilation, extended duration and near-instant cooldown. Inspired by David Martinez from Cyberpunk: Edgerunners.",
-      "url": "https://mod.io/g/cyberpunk-2077/m/apogee-david-martinez-edition",
-      "publishedAt": "2026-12-08",
+      "id": 6572815,
+      "title": "Hidden Dialogue Checks",
+      "author": "RMK_",
+      "summary": "Makes skill checks and lifepath dialogue choices look like normal dialogue options. Failed skill checks are hidden.",
+      "url": "https://mod.io/g/cyberpunk-2077/m/hidden-dialog-checks",
+      "publishedAt": "2026-12-17",
       "platforms": [
+        "PS5",
+        "Switch 2",
         "Xbox Series"
       ],
-      "image": "https://thumb.modcdn.io/mods/25b1/6499840/crop_640x360/ncxutlr5.png",
-      "category": "Cyberware",
-      "fingerprint": "a8560f7d80c5160e311e1503b06361f989abd84188083244ee9c1633d8a363c3",
+      "image": "https://thumb.modcdn.io/mods/9fd6/6572815/crop_640x360/console_header.jpg",
+      "category": "User Interface (UI)",
+      "fingerprint": "43d4e8789ad7f74dde40fb6d18356be70bc595f8fc73f97ff3c1af1450d5f880",
+      "available": true
+    },
+    {
+      "id": 6582313,
+      "title": "I'll Fly Away - Mitch Message Trigger Fix",
+      "author": "PinkyDude",
+      "summary": "Force Mitch's holo message for I'll Fly Away to trigger correctly after finishing Riders of the Storm",
+      "url": "https://mod.io/g/cyberpunk-2077/m/ill-fly-away-mitch-message-trigger-fix",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/5959/6582313/crop_640x360/thumbnail.jpg",
+      "category": "Immersion",
+      "fingerprint": "fed7d06d40ced8642a64c71cd67ae686225faf134babd5a7bf13c4f202fb5d4d",
+      "available": true
+    },
+    {
+      "id": 6582331,
+      "title": "Spy in the Jungle - Mark Bana Avatar Fix",
+      "author": "PinkyDude",
+      "summary": "Fix the new appearance of Mark Bana in his holo avatar for a better immersion",
+      "url": "https://mod.io/g/cyberpunk-2077/m/spy-in-the-jungle-mark-bana-avatar-fix",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/8c54/6582331/crop_640x360/thumbnail.jpg",
+      "category": "Immersion",
+      "fingerprint": "546e844814ca4c85257186ec5d3d03325e1a301d64486b4128d9c9678fc7a0ea",
+      "available": true
+    },
+    {
+      "id": 6582344,
+      "title": "Equal ASSets - Better Tight Suit",
+      "author": "PinkyDude",
+      "summary": "Add some definition on the male tight suit variant",
+      "url": "https://mod.io/g/cyberpunk-2077/m/equal-assets-better-tight-suit",
+      "publishedAt": "2026-12-17",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/5cc6/6582344/crop_640x360/thumbnail.jpg",
+      "category": "Models and Textures",
+      "fingerprint": "0298c56dda2e372f63eccca47f18f228b98dbe06649e6349e313779b93d81dc2",
       "available": true
     },
     {
@@ -2915,6 +3137,28 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "new": [
+        6464854,
+        6470615,
+        6471446,
+        6473329,
+        6474861,
+        6478110,
+        6501796,
+        6503085,
+        6540898,
+        6572815,
+        6582313,
+        6582331,
+        6582344
+      ],
+      "updated": [
+        6312697,
+        6499840
+      ]
+    },
     {
       "date": "2026-12-16",
       "new": [],
