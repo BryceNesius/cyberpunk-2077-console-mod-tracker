@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T02:20:28.852Z",
+  "checkedAt": "2026-12-18T09:37:21.160Z",
   "mods": [
     {
       "id": 6222921,
@@ -272,6 +272,22 @@
       "image": "https://thumb.modcdn.io/mods/5c6d/6351946/crop_640x360/ifv.png",
       "category": "Other Gameplay",
       "fingerprint": "4b0ab45cab7c11bb0b99ce3d79ddf106ce4f5b9e69152ba4c74b34c2535034de"
+    },
+    {
+      "id": 6352167,
+      "title": "Dance Off",
+      "author": "Deceptious",
+      "summary": "Adds the option to dance with someone at club dance floors. Judy, Panam, River, Kerry, Jackie, Reed, Alex, Johnny, and So Mi are all potential choices",
+      "url": "https://mod.io/g/cyberpunk-2077/m/dance-off",
+      "publishedAt": "2026-09-01",
+      "platforms": [
+        "PS5",
+        "Switch 2",
+        "Xbox Series"
+      ],
+      "image": "https://thumb.modcdn.io/mods/b208/6352167/crop_640x360/do.png",
+      "category": "Johnny Silverhand",
+      "fingerprint": "fb0ca1f572bb140280015193f93e0e16a9cbd2134daecd1aeacc4e75ba3edc1b"
     },
     {
       "id": 6352302,
