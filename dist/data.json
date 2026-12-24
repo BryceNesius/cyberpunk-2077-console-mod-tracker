@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T01:29:00.599Z",
+  "checkedAt": "2026-12-24T08:52:12.478Z",
   "mode": "tracked",
   "sourceNote": "Console catalog checked through the mod.io API. New and updated dates are first observed UTC dates, not guaranteed release dates. The first successful check is a baseline.",
   "mods": [
@@ -306,7 +306,7 @@
       ],
       "image": "https://thumb.modcdn.io/mods/b208/6352167/crop_640x360/do.png",
       "category": "Johnny Silverhand",
-      "fingerprint": "fb0ca1f572bb140280015193f93e0e16a9cbd2134daecd1aeacc4e75ba3edc1b",
+      "fingerprint": "ac1f62d7a20149adbd2295999a379e3bc7a0f8f8ecb88ed2ea2807a4caef61cf",
       "available": true
     },
     {
@@ -3154,6 +3154,13 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-24",
+      "new": [],
+      "updated": [
+        6352167
+      ]
+    },
     {
       "date": "2026-12-18",
       "new": [
