@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T06:27:46.451Z",
+  "checkedAt": "2026-12-30T15:10:49.076Z",
   "mode": "tracked",
   "sourceNote": "Console catalog checked through the mod.io API. New and updated dates are first observed UTC dates, not guaranteed release dates. The first successful check is a baseline.",
   "mods": [
@@ -2939,7 +2939,7 @@
       "id": 6519668,
       "title": "World Map Untrack Fix",
       "author": "anygoodname",
-      "summary": "Allows to untrack quests and fixes a bug preventing untracking Point of Interest markers in the Map menu.",
+      "summary": "Allows to untrack quests and fixes a bug preventing untracking other markers in the Map menu.",
       "url": "https://mod.io/g/cyberpunk-2077/m/world-map-untrack-fix",
       "publishedAt": "2026-12-09",
       "platforms": [
